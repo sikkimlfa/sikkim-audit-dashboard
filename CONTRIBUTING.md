@@ -58,29 +58,9 @@ python3 scripts/analyze_data.py
 
 ---
 
-### Next Steps to Initialize and Push
+### Publishing
 
-Run the following commands in your Linux Mint terminal to initialize the repository, write the files, and publish to GitHub:
-
-```bash
-# 1. Navigate to project root
-cd /Home/sikkim-audit-dashboard
-
-# 2. Configure Git user credentials
-git config user.name ""
-git config user.email ""
-
-# 3. Stage all blueprint files and scripts
-git add README.md LICENSE INSTALL.md TROUBLESHOOTING.md CONTRIBUTING.md scripts/ index.html requirements.txt
-
-# 4. Create initial commit
-git commit -m "chore: initialize production repository blueprint and audit verification engine"
-
-# 5. Set branch to main and push
-git branch -M main
-git push -u origin main --force-with-lease
-
-```
-
-Once pushed, enable GitHub Pages under **Repository Settings** > **Pages** > **Build and Deployment: GitHub Actions** to publish the live dashboard at:
+GitHub Pages is enabled under **Repository Settings** > **Pages**, and the live dashboard is published at:
 [https://sikkimlfa.github.io/sikkim-audit-dashboard/](https://sikkimlfa.github.io/sikkim-audit-dashboard/)
+
+Pushes to `main` trigger `.github/workflows/deploy.yml` (and the `lint.yml` sanity checks). Work on a branch and open a PR instead of pushing directly to `main`.

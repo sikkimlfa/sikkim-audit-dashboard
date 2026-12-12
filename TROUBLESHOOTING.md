@@ -28,7 +28,7 @@
 * **Cause:** File ownership UID on the mounted drive differs from the active Linux user.
 * **Fix:** Add the repository path to Git safe directories:
 ```bash
-git config --global --add safe.directory /Home/sikkim-audit-dashboard
+git config --global --add safe.directory <path-to-this-clone>
 
 ```
 

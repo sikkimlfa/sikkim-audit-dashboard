@@ -24,8 +24,8 @@ Open your bash terminal:
 # Update package repositories
 sudo apt update && sudo apt install -y python3-venv python3-pip git
 
-# Navigate to project location
-cd /mnt/351095A642490756/lfa/Home/sikkim-audit-dashboard
+# Navigate to your clone of this repository (adjust to your machine)
+cd <path-to>/sikkim-audit-dashboard
 
 # Create virtual environment
 python3 -m venv venv
