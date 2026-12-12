@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets / local config
+.env
+
+# Logs & OS/editor noise
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# NOTE: data/raw/ (source PDFs/XLSX) and data/processed/*.json (dashboard
+# inputs fetched by index.html) are tracked intentionally — do not ignore.
