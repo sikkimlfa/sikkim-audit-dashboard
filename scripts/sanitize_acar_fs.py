@@ -6,10 +6,15 @@ Directorate of Local Fund Audit — Government of Sikkim
 
 import re
 import json
+import sys
 import difflib
 from pathlib import Path
 import pandas as pd
 import numpy as np
+
+# Console output includes the rupee sign; force UTF-8 so Windows cp1252 consoles don't crash.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
 # Master lookup mapping all historical spellings, shorthand, and BAC list prefixes
 # to canonical Local Body codes from the 212-unit whitelist

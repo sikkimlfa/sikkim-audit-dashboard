@@ -6,10 +6,15 @@ Directorate of Local Fund Audit — Government of Sikkim
 
 import re
 import json
+import sys
 from pathlib import Path
 from collections import defaultdict
 import pandas as pd
 import numpy as np
+
+# Console output includes the rupee sign; force UTF-8 so Windows cp1252 consoles don't crash.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
 from extract_annexures import (
     load_audit_whitelist,
